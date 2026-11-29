@@ -54,4 +54,3 @@ python3 gen_email_variants.py victim@test.com attacker@test.com -o payloads.txt
 
 For authorized security testing only. You are responsible for ensuring you
 have permission to test the target before using this tool.
-# password-reset
